@@ -44,9 +44,9 @@ export const SAGLAYICILAR: Saglayici[] = [
     aciklama: 'Ücretsiz anahtar (kart istemez). Türkçe, görüntü ve ses tanıma güçlü; seslendirme tarayıcıdan.',
     baseUrl: 'https://generativelanguage.googleapis.com/v1beta/openai',
     anahtarAdresi: 'https://aistudio.google.com/apikey',
-    stt: 'chat-audio', tts: null,
+    stt: null, tts: null,
     tercih: { chat: [/^gemini-\d+(\.\d+)?-flash$/], vision: [/^gemini-\d+(\.\d+)?-flash$/], stt: [/^gemini-\d+(\.\d+)?-flash$/] },
-    varsayilan: { chat: 'gemini-2.5-flash', vision: 'gemini-2.5-flash', stt: 'gemini-2.5-flash' },
+    varsayilan: { chat: 'gemini-3.5-flash', vision: 'gemini-3.5-flash' },
   },
   {
     id: 'groq', ad: 'Groq', ucretsiz: true,
